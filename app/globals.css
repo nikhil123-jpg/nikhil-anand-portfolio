@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+* { scroll-behavior: smooth; }
+body { background: #080811; }
+::selection { background: rgba(139, 92, 246, .45); color: white; }
+.grid-bg {
+  background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 54px 54px;
+  mask-image: linear-gradient(to bottom, black, transparent 88%);
+}
+.text-gradient {
+  background: linear-gradient(110deg, #fff 8%, #c4b5fd 48%, #60a5fa 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.glass {
+  background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+  border: 1px solid rgba(255,255,255,.10);
+  backdrop-filter: blur(18px);
+}
+.glow-orb { filter: blur(90px); opacity: .25; pointer-events: none; }
+.section-wrap { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+.section-kicker { color: #a78bfa; font-size: 11px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
+.section-title { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.08; font-weight: 700; letter-spacing: -.045em; }
+.card-hover { transition: transform .3s ease, border-color .3s ease, background .3s ease; }
+.card-hover:hover { transform: translateY(-5px); border-color: rgba(167,139,250,.42); background: rgba(255,255,255,.065); }
+.noise { position: relative; isolation: isolate; }
+.noise::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .12;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+}
