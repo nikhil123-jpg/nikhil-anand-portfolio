@@ -215,7 +215,9 @@ export default function Portfolio() {
           <p className="mb-5 text-xs font-semibold uppercase tracking-[.25em] text-violet-300">Have an idea?</p>
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">Let&apos;s create something <span className="bg-gradient-to-r from-violet-300 to-cyan-300 bg-clip-text text-transparent">meaningful.</span></h2>
           <p className="mx-auto mt-5 max-w-xl leading-7 text-slate-400">I’m open to connecting with fellow developers, learning from experienced people and exploring internship or collaboration opportunities.</p>
-          <a href="mailto:YOUR_EMAIL@example.com?subject=Hello%20Nikhil" className="mt-9 inline-flex items-center rounded-full bg-white px-7 py-4 text-sm font-semibold text-[#090912] transition hover:bg-violet-100">Say hello <Mail className="ml-2 h-4 w-4" /></a>
+          <a href="mailto:sominikhil721@gmail.com?subject=Hello%20Nikhil" className="mt-9 inline-flex items-center rounded-full bg-white px-7 py-4 text-sm font-semibold text-[#090912] transition hover:bg-violet-100">
+  Say hello <Mail className="ml-2 h-4 w-4" />
+</a>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/10 px-5 py-3 text-sm text-slate-400 transition hover:border-violet-300/30 hover:text-white"><Github size={17} /> GitHub <ExternalLink size={12} /></a>
             <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/10 px-5 py-3 text-sm text-slate-400 transition hover:border-violet-300/30 hover:text-white"><Linkedin size={17} /> LinkedIn <ExternalLink size={12} /></a>
